@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" fill="none">
+  <title>Successive frames of a sunset over a mountain lake</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#d57f76"/>
+      <stop offset=".58" stop-color="#ffcb93"/>
+      <stop offset="1" stop-color="#ffeed0"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#ffe1b9"/>
+      <stop offset="1" stop-color="#dc8174"/>
+    </linearGradient>
+    <clipPath id="screen"><rect width="306" height="184" rx="10"/></clipPath>
+    <g id="ridges">
+      <path fill="#dd8270" d="M0 79 18 71 42 88 66 83 92 94 139 77 154 82 163 81 197 100 229 86 240 90 275 70 306 65V132H0Z"/>
+      <path fill="#c45e57" d="M0 59 35 70 45 81 61 82 71 89 92 95 120 99 160 111 183 108 209 101 222 92 232 95 245 85 266 80 297 61 306 69V127H0Z"/>
+      <path fill="#963e4b" d="M0 68 32 85 65 95 100 102 118 110 138 116 161 119 202 111 233 106 250 94 260 94 289 78 306 73V132H0Z"/>
+      <path fill="#762f44" d="m0 86 25 6 51 19 23 4 29 9 32 3 47-8 25-1 25-9 13-8 14-3 22-12v51H0Z"/>
+      <path fill="url(#water)" d="M0 126H306V184H0Z"/>
+      <path fill="#fff0c9" d="m141 129 74-2-13 3-22 1 19 3-37 2-15-2 22-3Zm13 13 23-3 16 2-28 3Zm20 7 28-1-8 2-27 2Zm-9 12 18-4 12 1-11 3Z"/>
+      <path fill="#52233a" d="m0 102 22 4 33 9 13 6 45 8-16 2-70 2L0 130Zm306-4-25 11-12 9-23 5-15 6-19 5 57 2 37-3Z"/>
+      <path d="m0 124 47 8 24 10 23 5 35 15 22 3 29 19H0Zm306 3-25 6-18 12-14 1-25 18-19 6-18 14h119Z" fill="#341e32"/>
+    </g>
+    <g id="frame">
+      <g clip-path="url(#screen)">
+        <path fill="url(#sky)" d="M0 0H306V184H0Z"/>
+        <circle cx="180" cy="72" r="27" fill="#fff5d1"/>
+        <path d="m0 45 19-2 15-5 18 3 20-3 23 5 32 2Zm306-19-23-1-13-5-21 4-11-1-12 4-21 2h101Z" fill="#ffe6c3" opacity=".6"/>
+        <use href="#ridges"/>
+        <path stroke="#632d39" stroke-linecap="round" stroke-width="2.6" d="M91 60q7 0 12 6 4-8 12-10m8-9q5 0 8 4 2-5 8-7m-76 4q6-1 10 3 3-5 8-6"/>
+      </g>
+      <rect x="-3" y="-3" width="312" height="190" rx="13" stroke="white" stroke-width="6"/>
+    </g>
+  </defs>
+  <use href="#frame" x="5" y="4" opacity=".45"/>
+  <use href="#frame" x="32" y="32" opacity=".78"/>
+  <use href="#frame" x="59" y="60"/>
+  <path fill="#fff" stroke="#fff" stroke-linejoin="round" stroke-width="16" d="m328 196 11 65 15-19 14 26 12-7-14-25 24-4Z"/>
+  <path fill="#401f32" stroke="#401f32" stroke-linejoin="round" stroke-width="4" d="m328 196 11 65 15-19 14 26 12-7-14-25 24-4Z"/>
+</svg>
